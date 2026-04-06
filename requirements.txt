@@ -1,0 +1,8 @@
+pydantic==2.5.3
+pydantic-settings==2.1.0
+sqlalchemy==2.0.25
+feedparser==6.0.10
+apscheduler==3.10.4
+aiogram==3.3.0
+aiohttp-socks
+requests
